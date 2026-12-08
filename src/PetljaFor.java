@@ -30,7 +30,7 @@ public class PetljaFor {
 
         long umnožak = 1;
 
-        for (int i = 44; i <= 55; i++) {
+        for (int i = 45; i < 55; i++) {
             umnožak *= i;
         }
 
